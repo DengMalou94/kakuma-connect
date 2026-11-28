@@ -506,3 +506,22 @@ textarea.form-control {
     transition-duration: 0.01ms !important;
   }
 }
+
+.field-input {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #ffffff;
+  color: #142b45;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.field-input:focus {
+  border-color: #159c91;
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(21 156 145 / 12%);
+}
